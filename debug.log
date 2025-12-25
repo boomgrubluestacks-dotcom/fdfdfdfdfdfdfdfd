@@ -1,0 +1,68 @@
+[2025-11-28 15:07:04] [INFO] [MainThread] ============================================================
+[2025-11-28 15:07:04] [INFO] [MainThread] Prestige logged and Initializated
+[2025-11-28 15:07:04] [INFO] [MainThread] ============================================================
+[2025-11-28 15:07:13] [INFO] [MainThread] [System] ============================================================
+[2025-11-28 15:07:13] [INFO] [MainThread] [System] Prestige Starting
+[2025-11-28 15:07:13] [INFO] [MainThread] [System] ============================================================
+[2025-11-28 15:07:13] [INFO] [MainThread] [System] Global exception handler installed
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [UI] Window geometry set
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [UI] Window flags configured
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [UI] Layout structure created
+[2025-11-28 15:07:13] [INFO] [MainThread] [UI] Tab placeholders created (lazy loading enabled)
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [UI] Config signal will be connected when tab is loaded
+[2025-11-28 15:07:13] [INFO] [MainThread] [System] MainWindow created successfully
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [Triggerbot] Triggerbot not starting: disabled in config
+[2025-11-28 15:07:13] [DEBUG] [MainThread] [Threading] Auto pistol not enabled
+[2025-11-28 15:07:13] [INFO] [MainThread] [Threading] Menu toggle thread started
+[2025-11-28 15:07:14] [DEBUG] [MainThread] [UI] aimbot tab loaded successfully
+[2025-11-28 15:07:16] [DEBUG] [MainThread] [UI] trigger tab loaded successfully
+[2025-11-28 15:07:16] [DEBUG] [MainThread] [UI] esp tab loaded successfully
+[2025-11-28 15:07:16] [DEBUG] [MainThread] [UI] misc tab loaded successfully
+[2025-11-28 15:07:16] [DEBUG] [MainThread] [UI] config tab loaded successfully
+[2025-11-28 15:07:18] [INFO] [MainThread] [Config] Loading config: antiaim
+[2025-11-28 15:07:18] [INFO] [MainThread] [Config] Config loaded successfully: antiaim
+[2025-11-28 15:07:18] [INFO] [MainThread] [UI] Refreshing all tabs after config load
+[2025-11-28 15:07:18] [DEBUG] [MainThread] [UI] Refreshing aimbot
+[2025-11-28 15:07:18] [INFO] [MainThread] [Threading] Pitch jitter thread started
+[2025-11-28 15:07:18] [DEBUG] [MainThread] [UI] Refreshing trigger
+[2025-11-28 15:07:18] [DEBUG] [MainThread] [UI] Refreshing esp
+[2025-11-28 15:07:18] [DEBUG] [MainThread] [UI] Refreshing misc
+[2025-11-28 15:07:18] [INFO] [MainThread] [Threading] FOV thread started
+[2025-11-28 15:07:18] [INFO] [MainThread] [UI] Refreshed 4 loaded tabs: aimbot, trigger, esp, misc
+[2025-11-28 15:07:18] [DEBUG] [MainThread] [Config] Config loaded signal emitted
+[2025-11-28 15:07:39] [INFO] [MainThread] [Threading] Pitch jitter stop signaled
+[2025-11-28 15:07:49] [INFO] [MainThread] [Threading] Triggerbot thread started
+[2025-12-22 21:55:43] [INFO] [MainThread] ============================================================
+[2025-12-22 21:55:43] [INFO] [MainThread] Prestige logged and Initializated
+[2025-12-22 21:55:43] [INFO] [MainThread] ============================================================
+[2025-12-24 22:02:58] [INFO] [MainThread] ============================================================
+[2025-12-24 22:02:58] [INFO] [MainThread] Prestige logged and Initializated
+[2025-12-24 22:02:58] [INFO] [MainThread] ============================================================
+[2025-12-24 22:06:55] [INFO] [MainThread] [System] ============================================================
+[2025-12-24 22:06:55] [INFO] [MainThread] [System] Prestige Starting
+[2025-12-24 22:06:55] [INFO] [MainThread] [System] ============================================================
+[2025-12-24 22:06:55] [INFO] [MainThread] [System] Global exception handler installed
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [UI] Window geometry set
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [UI] Window flags configured
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [UI] Layout structure created
+[2025-12-24 22:06:55] [INFO] [MainThread] [UI] Tab placeholders created (lazy loading enabled)
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [UI] Config signal will be connected when tab is loaded
+[2025-12-24 22:06:55] [INFO] [MainThread] [System] MainWindow created successfully
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [Triggerbot] Triggerbot not starting: disabled in config
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [Threading] Auto pistol not enabled
+[2025-12-24 22:06:55] [INFO] [MainThread] [Threading] Menu toggle thread started
+[2025-12-24 22:06:55] [DEBUG] [MainThread] [UI] aimbot tab loaded successfully
+[2025-12-24 22:07:10] [DEBUG] [MainThread] [UI] esp tab loaded successfully
+[2025-12-24 22:07:55] [DEBUG] [MainThread] [UI] misc tab loaded successfully
+[2025-12-24 22:07:56] [INFO] [MainThread] [Threading] ThirdPerson runner started
+[2025-12-24 22:08:14] [INFO] [MainThread] [Threading] ThirdPerson runner stopped
+[2025-12-24 22:08:14] [INFO] [MainThread] [Threading] ThirdPerson runner started
+[2025-12-24 22:08:16] [DEBUG] [MainThread] [UI] trigger tab loaded successfully
+[2025-12-24 22:13:23] [INFO] [MainThread] [Threading] Triggerbot thread started
+[2025-12-24 22:41:11] [DEBUG] [MainThread] [UI] config tab loaded successfully
+[2025-12-25 18:58:02] [INFO] [MainThread] ============================================================
+[2025-12-25 18:58:02] [INFO] [MainThread] Prestige logged and Initializated
+[2025-12-25 18:58:02] [INFO] [MainThread] ============================================================
+[2025-12-25 18:58:16] [INFO] [MainThread] ============================================================
+[2025-12-25 18:58:16] [INFO] [MainThread] Prestige logged and Initializated
+[2025-12-25 18:58:16] [INFO] [MainThread] ============================================================
